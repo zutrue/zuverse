@@ -17,7 +17,7 @@ import https from "node:https";
 import { URL } from "node:url";
 
 export const ZURELAY_BASE_URL = (process.env.ZURELAY_BASE_URL || "https://api.zurelay.com/v1").replace(/\/+$/, "");
-export const SIGNUP_URL = "https://zurelay.com";
+export const SIGNUP_URL = "https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=cli";
 export const BILLING_URL = "https://zurelay.com/app/billing";
 
 export const MODELS = {

@@ -11,7 +11,7 @@ First run in a fresh clone:
 
 1. `npm install` (downloads ffmpeg too)
 2. `node bin/zuverse.mjs doctor`
-3. If the Zurelay key is missing, ask the user for one (https://zurelay.com, API keys) and have them put
+3. If the Zurelay key is missing, ask the user for one (https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=claude-code, API keys) and have them put
    `ZURELAY_API_KEY=zr_live_...` in `.env` (gitignored). Never print, echo or commit the key.
 
 Rendering costs the user money: show `node bin/zuverse.mjs cost <project>` and get a yes before any command with

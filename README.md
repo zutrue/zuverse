@@ -18,7 +18,7 @@ Open Claude Code in any folder and paste:
 Set up Zuverse from https://github.com/zutrue/zuverse and remake this ad for my business: <link to the ad>
 ```
 
-That's it. Claude clones the repo, installs it, asks for your [Zurelay](https://zurelay.com) API key, reads the
+That's it. Claude clones the repo, installs it, asks for your [Zurelay](https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=readme) API key, reads the
 ad, and walks you through the remake.
 
 <details>
@@ -63,7 +63,7 @@ Two ways to remake:
 ## Why Zurelay
 
 Zuverse needs three kinds of AI: a model that watches video (Gemini 3.1 Pro), an image model (GPT Image 2.5) and a
-video model (Seedance 2.5). [Zurelay](https://zurelay.com) serves all of them behind **one OpenAI-compatible API
+video model (Seedance 2.5). [Zurelay](https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=readme) serves all of them behind **one OpenAI-compatible API
 key**, prepaid from $10 with no subscription, at a fraction of each lab's own price. It takes the ad and the
 photos inline, so there's nothing to host, and failed videos aren't charged. (Full disclosure: Zurelay is made by
 the same team as Zuverse.)
@@ -83,10 +83,10 @@ the same team as Zuverse.)
 | 15 s at 720p | about $5 | about $7.40 |
 | 30 s at 720p | about $9.70 | about $14.50 (29 s reference) |
 
-Live prices: [zurelay.com/models](https://zurelay.com/models). `zuverse cost` shows the price of your exact settings
+Live prices: [zurelay.com/models](https://zurelay.com/models?utm_source=zuverse&utm_medium=referral&utm_campaign=readme). `zuverse cost` shows the price of your exact settings
 before you render.
 
-**Get a key:** sign up at [zurelay.com](https://zurelay.com), add credit, create an API key, and put it in a `.env`
+**Get a key:** sign up at [zurelay.com](https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=readme), add credit, create an API key, and put it in a `.env`
 file next to where you run Zuverse:
 
 ```bash
@@ -213,4 +213,4 @@ as yours. Follow the terms of the platforms you post on.
 
 ## License
 
-MIT. Made by the team behind [Zuops](https://zuops.com) and [Zurelay](https://zurelay.com).
+MIT. Made by the team behind [Zuops](https://zuops.com) and [Zurelay](https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=readme).

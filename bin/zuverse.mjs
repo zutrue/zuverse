@@ -169,7 +169,7 @@ async function printCost(project) {
   out(`  Video: Seedance 2.5, ${settings.durationSeconds}s at ${res}: ${usd(video.output)}${video.reference ? ` + ${usd(video.reference)} for the ${info.clipSeconds}s reference clip` : ""}`);
   if (frames + cast) out(`  Images: ${cast ? "1 cast face" : ""}${cast && frames ? " + " : ""}${frames ? `up to ${frames} shot frames` : ""} on GPT Image 2.5: about ${usd(images)}`);
   out(`  Reading the ad: about ${usd(READ_PRICE)}`);
-  out(`  Total: about ${usd(video.total + images + READ_PRICE)}   (failed videos are free; live prices: https://zurelay.com/models)`);
+  out(`  Total: about ${usd(video.total + images + READ_PRICE)}   (failed videos are free; live prices: https://zurelay.com/models?utm_source=zuverse&utm_medium=referral&utm_campaign=cli)`);
   const draft = videoCost({ seconds: settings.durationSeconds, resolution: "480p", referenceSeconds: sends ? info.clipSeconds ?? settings.durationSeconds : 0 });
   if (res !== "480p") out(`  Tip: a 480p draft of the same video costs ${usd(draft.total)}.`);
 }

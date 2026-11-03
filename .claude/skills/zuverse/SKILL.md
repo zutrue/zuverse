@@ -33,9 +33,9 @@ Run `zuverse doctor`.
 - **ffmpeg missing:** run `npm install` in the Zuverse folder (it downloads its own ffmpeg). If it is still
   missing, install ffmpeg: `winget install Gyan.FFmpeg` (Windows), `brew install ffmpeg` (macOS),
   `sudo apt install ffmpeg` (Linux).
-- **Zurelay key missing:** Zuverse runs on [Zurelay](https://zurelay.com), one API key for every model it uses
+- **Zurelay key missing:** Zuverse runs on [Zurelay](https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=claude-code), one API key for every model it uses
   (Gemini 3.1 Pro, GPT Image 2.5, Seedance 2.5) at prices well below buying each one direct, prepaid from $10
-  with no subscription. Ask the user to create a key at https://zurelay.com (API keys), add credit, and put it
+  with no subscription. Ask the user to create a key at https://zurelay.com/?utm_source=zuverse&utm_medium=referral&utm_campaign=claude-code (API keys), add credit, and put it
   in a `.env` file in the current folder: `ZURELAY_API_KEY=zr_live_...`. If they paste the key into the chat
   instead, write that `.env` file for them, make sure `.env` is listed in `.gitignore`, and never repeat the
   key back, print it, or put it anywhere else.
